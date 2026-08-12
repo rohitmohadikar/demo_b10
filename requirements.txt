@@ -1,0 +1,40 @@
+# Core
+streamlit==1.60.0
+pandas==3.0.5
+numpy==2.5.1
+
+# ML / Deep Learning
+torch==2.13.0
+transformers==5.14.1
+scikit-learn==1.9.0
+joblib==1.5.3
+safetensors==0.8.0
+tokenizers==0.22.2
+
+# Database
+pymysql==1.2.0
+sqlalchemy==2.0.51
+python-dotenv==1.2.2
+
+# Download from Google Drive
+gdown==6.1.0
+
+# NLP utilities
+nltk==3.10.0
+regex==2026.7.19
+
+# Visualization (if you use charts/wordclouds)
+matplotlib==3.11.1
+seaborn==0.13.2
+wordcloud==1.9.6
+plotly==6.9.0
+altair==6.2.2
+pydeck==0.9.3
+
+# Utils
+tqdm==4.70.0
+huggingface_hub==1.26.0
+scipy==1.18.0
+torchvision==0.28.0
+
+accelerate>=1.1.0
